@@ -7,7 +7,7 @@ Ele serve como fonte única de verdade para desenvolvedores, arquitetos e stakeh
 
 ---
 
-## 1. Diagrama de Componentes[text](url)
+## 1. Diagrama de Componentes
 ## 2. Diagrama de Sequência[text](url)
 ## 3. RFCs (Request for Comments)[text](url)
 ## 4. ADRs (Architecture Decision Records)[text](url)
