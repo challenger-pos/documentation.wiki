@@ -7,9 +7,9 @@ Ele serve como fonte única de verdade para desenvolvedores, arquitetos e stakeh
 
 ---
 
-## 1. Diagrama de Componentes (C4 – Component Diagram)
-## 2. Diagrama de Sequência
-## 3. RFCs (Request for Comments)
-## 4. ADRs (Architecture Decision Records)
-## 5. Justificativa para Escolha do Banco de Dados
+## 1. Diagrama de Componentes[text](url)
+## 2. Diagrama de Sequência[text](url)
+## 3. RFCs (Request for Comments)[text](url)
+## 4. ADRs (Architecture Decision Records)[text](url)
+## 5. Justificativa para Escolha do Banco de Dados[text](url)
 
