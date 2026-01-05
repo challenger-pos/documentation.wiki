@@ -8,8 +8,8 @@ Ele serve como fonte única de verdade para desenvolvedores, arquitetos e stakeh
 ---
 
 ## 1. [Diagrama de Componentes](diagrama_de_componentes)
-## 2. [Diagrama de Sequência](url)
+## 2. [Diagrama de Sequência](diagrama_sequencia)
 ## 3. [RFCs (Request for Comments)](rfcs)
-## 4. [ADRs (Architecture Decision Records)](url)
+## 4. [ADRs (Architecture Decision Records)](adrs)
 ## 5. [Justificativa para Escolha do Banco de Dados](url)
 
