@@ -11,5 +11,5 @@ Ele serve como fonte única de verdade para desenvolvedores, arquitetos e stakeh
 ## 2. [Diagrama de Sequência](diagrama_sequencia)
 ## 3. [RFCs (Request for Comments)](rfcs)
 ## 4. [ADRs (Architecture Decision Records)](adrs)
-## 5. [Justificativa para Escolha do Banco de Dados](url)
+## 5. [Justificativa para Escolha do Banco de Dados](escolha_db)
 
