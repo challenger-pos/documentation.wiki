@@ -12,4 +12,5 @@ Ele serve como fonte única de verdade para desenvolvedores, arquitetos e stakeh
 ## 3. [RFCs (Request for Comments)](rfcs)
 ## 4. [ADRs (Architecture Decision Records)](adrs)
 ## 5. [Justificativa para Escolha do Banco de Dados](escolha_db)
+## 6. [Entidades / Diagrama ER](entidades)
 
